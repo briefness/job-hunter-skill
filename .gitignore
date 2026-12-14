@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+.idea/
+
+# Local runtime, secrets & personal profile (never commit)
+.env
+.env.*
+config.json
+config.local.json
+ledger.json
+heartbeat.json
+watchdog-state.json
+auto-push-state.json
+ecosystem-targets.json
+profile.md
+*.log
+*.lock/
+tmp-*.md
+latest-*.json
+archive/

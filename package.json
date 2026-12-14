@@ -1,0 +1,26 @@
+{
+  "name": "job-hunter-skill",
+  "version": "1.0.0",
+  "description": "Zero-risk, zero-dependency Agent Skill for automated multi-source job hunting (75+ official ATS, 12+ boards, 7 remote APIs, OS-native scheduling & watchdog)",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "check": "for f in scripts/*.mjs; do node --check \"$f\" || exit 1; done",
+    "test": "node --test scripts/selftest.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/briefness/job-hunter-skill.git"
+  },
+  "keywords": [
+    "agent-skills",
+    "job-search",
+    "automation",
+    "ats",
+    "feishu",
+    "nodejs"
+  ]
+}

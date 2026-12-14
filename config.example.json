@@ -1,0 +1,7 @@
+{
+  "feishuUserId": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "gmailAccount": "your-email@gmail.com",
+  "larkCliBin": "lark-cli",
+  "warningsAlertThreshold": 10,
+  "checkEmailHeartbeat": true
+}

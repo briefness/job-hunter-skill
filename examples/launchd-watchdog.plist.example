@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.job-hunter.watchdog</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>&lt;NODE_BIN&gt;</string>
+    <string>&lt;SKILL_DIR&gt;/scripts/watchdog.mjs</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>JOB_HUNTER_HOME</key>
+    <string>&lt;JOB_HUNTER_HOME&gt;</string>
+    <key>LARKSUITE_CLI_NO_UPDATE_NOTIFIER</key>
+    <string>1</string>
+    <key>LARKSUITE_CLI_NO_SKILLS_NOTIFIER</key>
+    <string>1</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>&lt;JOB_HUNTER_HOME&gt;/watchdog.log</string>
+  <key>StandardErrorPath</key>
+  <string>&lt;JOB_HUNTER_HOME&gt;/watchdog.log</string>
+</dict>
+</plist>

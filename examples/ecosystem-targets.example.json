@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-14",
+  "targets": [
+    {
+      "name": "Example AI Studio",
+      "chain": "AI Agent / 音视频创作",
+      "stage": "早期高成长创业团队",
+      "location": "上海 / 远程",
+      "url": "https://example-ai.dev",
+      "careerUrl": "https://boards.greenhouse.io/exampleai",
+      "matchHint": "Canvas / WebAV 多轨创作工作台前端"
+    },
+    {
+      "name": "Example Feishu Hire Team",
+      "chain": "具身智能 / 多模态",
+      "stage": "早期 VC 投资团队",
+      "location": "杭州",
+      "url": "https://example-robotics.cn",
+      "careerUrl": "https://example.jobs.feishu.cn/index",
+      "matchHint": "数据可视化与全栈控制台前端"
+    },
+    {
+      "name": "Example Remote Infra",
+      "chain": "Developer Tools",
+      "stage": "Series A 出海团队",
+      "location": "Worldwide Remote",
+      "url": "https://example-infra.io",
+      "careerUrl": "https://jobs.ashbyhq.com/exampleinfra",
+      "matchHint": "React / TypeScript 开发者控制台"
+    },
+    {
+      "name": "Example Web3 Exchange",
+      "chain": "Web3 / 合规交易终端",
+      "stage": "头部合规数字资产平台",
+      "location": "上海 / 远程",
+      "url": "https://example-exchange.com",
+      "careerUrl": "https://boards.greenhouse.io/exampleexchange",
+      "matchHint": "交易前端性能与 SSR 专项"
+    }
+  ]
+}
